@@ -1,0 +1,1 @@
+![DALL·E 2024-03-28 08 42 27 - brain cells, neurons and axons like planets and stars, animals like monkeys dolphins and mice in the space, colorful, expressive oil painting](https://github.com/Vadori/cytoark/assets/36676465/10274398-5434-43a4-afd3-a34fe5581225)
